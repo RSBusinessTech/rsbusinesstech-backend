@@ -142,7 +142,8 @@ public class Configurer
                                                     "https://www.anaangproperty.my",       "https://anaangproperty.my",
                                                     "https://www.homeinkl.com",            "https://homeinkl.com",
                                                     "https://www.homeinkl.netlify.app",    "https://homeinkl.netlify.app",   //remove later
-                                                    "https://www.1pavilionsquareklcc.com","https://1pavilionsquareklcc.com",
+                                                    "https://www.1pavilionsquareklcc.com",  "https://1pavilionsquareklcc.com",
+                                                    "https://www.libericamyhub1985.com",    "https://libericamyhub1985.com",
                                                     "https://roomrentalkl.netlify.app"
                                                     )
                                             );
